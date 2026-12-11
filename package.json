@@ -34,7 +34,7 @@
     "pinia": "^4.1.0",
     "tesseract.js": "7.0.0",
     "tesseract.js-core": "7.0.0",
-    "vue": "^3.5.46",
+    "vue": "^3.5.47",
     "wasm-feature-detect": "1.10.1"
   },
   "devDependencies": {
