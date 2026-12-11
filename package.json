@@ -29,7 +29,7 @@
     "@tesseract.js-data/eng": "1.0.0",
     "@tesseract.js-data/fra": "1.0.0",
     "@vite-pwa/astro": "^2.0.3",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "dexie": "^4.4.7",
     "pinia": "^4.1.0",
     "tesseract.js": "7.0.0",
